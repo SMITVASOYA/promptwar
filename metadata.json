@@ -1,0 +1,6 @@
+{
+  "name": "Cooking To-Do List Planner",
+  "description": "Create daily cooking plans with meal options, grocery list aggregator, budget status, ingredient substitutions, and step-by-step cooking steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
